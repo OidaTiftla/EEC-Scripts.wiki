@@ -122,3 +122,13 @@ Relevant files:
 
 - `fetchPrune.sh`
 - `.gitignore`
+
+
+## GitLab integration
+
+Relevant files:
+
+- `.gitlab/*`
+
+
+This folder contains some example templates you can use in GitLab to create milestones and issues.
